@@ -23,7 +23,7 @@ Aplicação desktop em Python integrada ao MySQL para controle de acervo, usuár
 
 ## Como Executar
 1. No MySQL Workbench, execute `script/01_criacao_banco.sql` e depois `script/02_povoamento.sql`.
-2. Execute o arquivo `SistemaBiblioteca_509747.exe` **ou** rode via código-fonte:
+2. Execute o arquivo `executavel/SistemaBiblioteca_509747.exe` **ou** rode via código-fonte:
    ```powershell
    .\.venv\Scripts\Activate.ps1
    python app\main.py
